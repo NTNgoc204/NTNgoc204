@@ -12,7 +12,7 @@ I worked on the front end of each project.
 
 | Project | What it is | Built with | Links |
 | --- | --- | --- | --- |
-| **LuxMap** | GIS and IoT street lighting platform for rural communes. Capstone project, team of 5. | React, TypeScript, Redux-Saga, MapLibre GL | [Demo](https://luxmap.com.vn) (login required) |
+| **LuxMap** | GIS and IoT street lighting platform for rural communes. Capstone project, team of 5. | React, TypeScript, Redux-Saga, MapLibre GL | [Demo](https://luxmap.com.vn) (login required), [Code](https://github.com/LuxMapLabs/luxmap-web) |
 | **AI Career Guidance** | Career orientation platform for students, with a companion Flutter app. | React, Redux Toolkit, SignalR, PayOS | [Demo](https://4s-company.vercel.app/), [Code](https://github.com/NTNgoc204/4S_FE) |
 | **Data Labeling Support System** | Web app for labeling image datasets and reviewing the results. | React, Fabric.js, Redux-Saga | [Code](https://github.com/thanhnh2004/Data-Labeling-Support-System) |
 | **Franchise Store** | Franchise retail system with dashboards, forms and report export. | React, Recharts, Formik | [Code](https://github.com/NTNgoc204/FranchiseStore-FE) |
